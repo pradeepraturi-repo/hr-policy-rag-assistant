@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# ChromaDB local storage
+chroma_db/
+chroma_langchain_db/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Private source documents
+data/private/
